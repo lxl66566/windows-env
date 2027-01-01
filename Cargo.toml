@@ -29,7 +29,7 @@ name = "main"
 [dependencies]
 clap      = { version = "4", features = ["derive"], optional = true }
 thiserror = "2"
-windows   = { version = "0.62.1", features = [
+windows   = { version = "0.101.0", features = [
   "Win32_Foundation",
   "Win32_Security",
   "Win32_System_Environment",
